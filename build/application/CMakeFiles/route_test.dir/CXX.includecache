@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/yang/Cppproject/APPProject/lesson29_file_manager/application/route_test.cc
+iostream
+-
+vector
+-
+regex
+-
+string
+-
+chrono
+-
+random
+-
+memory
+-
+map
+-
+unordered_map
+-
+functional
+-
+

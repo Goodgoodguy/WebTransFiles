@@ -1,0 +1,11 @@
+DROP DATABASE IF EXISTS order_manager;
+
+CREATE DATABASE IF NOT EXISTS order_manager DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+-- CREATE TABLE IF NOT EXISTS orders (
+--     id INT PRIMARY KEY AUTO_INCREMENT,
+--     order_items VARCHAR(50) NOT NULL,
+--     custemer_id INT NOT NULL
+-- ) ENGINE=
+
+SHOW ENGINES;

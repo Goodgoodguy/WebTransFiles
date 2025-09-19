@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../lib/libmymuduo_application.a  CMakeFiles/mymuduo_application.dir/AuthManager.cc.o CMakeFiles/mymuduo_application.dir/DatabaseManager.cc.o CMakeFiles/mymuduo_application.dir/FileManager.cc.o CMakeFiles/mymuduo_application.dir/ShareManager.cc.o
+/usr/bin/ranlib ../lib/libmymuduo_application.a
